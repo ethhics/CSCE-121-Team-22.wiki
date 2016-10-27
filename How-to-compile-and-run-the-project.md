@@ -1,0 +1,1 @@
+If you're on a unix system, like build.tamu.edu for instance, navigate to the root project folder with the README.md in it and execute the command `make`. Magic happens, and you'll be left with an executable file just like a.out but called PROJECT. It's located in the `bin` directory, and so to execute it from the root project folder you'd type `bin/PROJECT`.
