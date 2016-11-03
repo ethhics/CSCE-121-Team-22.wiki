@@ -1,9 +1,10 @@
-# TileUID (int)
-A unique identifier for individual tiles. Prevents two tiles of the same type from being confused.
+# TileUID (static int)
+A unique identifier for individual tiles. Prevents two tiles of the same type from being confused. Because it is static, changes to TileUID will not show up when creating tiles.
 
 # TileType (enum)
 Defines all types of tiles and their corresponding character
-## ZERO = '0', ONE = '1', PLUS = '+', LPAREN = '(', RPAREN = ')', etc.
+
+ZERO = '0', ONE = '1', PLUS = '+', LPAREN = '(', RPAREN = ')', etc.
 
 # Tile (class)
 Defines a tile as having a type and value (from tiletype)
